@@ -11,12 +11,14 @@ A decentralized property registration and title transfer system built with **Sol
 - **Immutable Land Registration:** Property owners register land parcels with location, square footage, and valuation on-chain.
 - **Authority Verification:** Role-based access control ensures only an authorized government inspector can verify property titles before sale.
 - **Tamper-Proof Ownership Transfer:** Smart contract enforces verification checks before executing ownership transfers and logs every step via blockchain events.
-  ## System Workflow
+## System Workflow
+
 ```mermaid
 flowchart LR
     A[Seller Registers Land] -->|Smart Contract| B[(Ethereum Blockchain)]
     C[Government Inspector] -->|Verifies Title| B
     B -->|Checks Verification| D[Ownership Transferred to Buyer]
+```
 
 ## How to Run
 1. Start a local Ethereum blockchain using **Ganache** (`http://127.0.0.1:7545`).
